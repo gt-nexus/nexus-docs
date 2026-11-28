@@ -26,13 +26,13 @@ Both macOS and Linux machines include the OpenSSH utility `ssh` in the built-in 
 
 In a terminal, run the following command:
 
-    ssh username@login-nexus-1.pace.gatech.edu
+    ssh username@login1.nexus.gatech.edu
 
 Replace `username` with your assigned Nexus username, then press `Return` or `Enter`.
 
 If you're using a third-party application, enter the following settings and start the session:
 
-    Hostname:        login-nexus-1.pace.gatech.edu
+    Hostname:        login1.nexus.gatech.edu
     Username:        <YourNexusUsername>
     Connection type: SSH
     Port:            22
@@ -41,9 +41,11 @@ If you're using a third-party application, enter the following settings and star
 
 You will then be prompted to complete an authentication step:
 
-<p align="center">
-  <img src="./nexus-mfa-image.png" alt="Nexus MFA Prompt" width="700">
-</p>
+```{image} /_static/nexus-mfa-image.png
+:width: 60%
+:align: center
+:alt: Nexus MFA Prompt
+```
 
 Follow the instructions on screen, either by opening the URL provided or by scanning the QR code. **Be sure to sign in with the same credentials associated with your ACCESS account.** Login will fail if you use a different institutional credential.
 
