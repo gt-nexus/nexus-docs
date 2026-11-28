@@ -26,13 +26,13 @@ Both macOS and Linux machines include the OpenSSH utility `ssh` in the built-in 
 
 In a terminal, run the following command:
 
-    ssh username@login-nexus-1.pace.gatech.edu
+    ssh username@login1.nexus.gatech.edu
 
 Replace `username` with your assigned Nexus username, then press `Return` or `Enter`.
 
 If you're using a third-party application, enter the following settings and start the session:
 
-    Hostname:        login-nexus-1.pace.gatech.edu
+    Hostname:        login1.nexus.gatech.edu
     Username:        <YourNexusUsername>
     Connection type: SSH
     Port:            22
