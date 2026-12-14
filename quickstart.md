@@ -13,9 +13,11 @@ Welcome! Before you can log in to Nexus for the first time, you need an ACCESS I
 
 If you've requested allocations on other ACCESS resources before, getting started on Nexus works the same way:
 
-1. Sign in with your ACCESS ID and [exchange your credits an allocation](https://allocations.access-ci.org/get-your-first-project) on Nexus
+1. Sign in with your ACCESS ID and [exchange your credits for an allocation](https://allocations.access-ci.org/exchange_calculator) on Nexus
 2. Watch for an email with your Nexus username
 3. [Log in to Nexus](/access/login.md)
+
+See {doc}`access/accounts` to estimate how many Nexus GPU-hours your ACCESS Credits can provide.
 
 ## New features and login options coming soon
 Nexus is a developing platform with additional tools and functionalities on the way. 
