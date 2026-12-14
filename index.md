@@ -41,7 +41,7 @@ quickstart
 %overview/architecture
 overview/hardware
 %overview/platform
-%access/accounts
+access/accounts
 access/login
 ```
 
